@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "TruckTrack Mobile",
+    "slug": "trucktrack-mobile",
+    "scheme": "trucktrack-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-font",
+      "expo-router"
+    ]
+  }
+}
